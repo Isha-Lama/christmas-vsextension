@@ -1,0 +1,55 @@
+{
+  "name": "christmas-vsextension",
+  "displayName": "Christmas Coding Cozy",
+  "description": "A cozy animated Christmas experience for VS Code: snowy navy theme, Santa's sleigh, and a festive animated scene.",
+  "version": "0.0.1",
+  "publisher": "isha-lama",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.90.0"
+  },
+  "categories": [
+    "Themes",
+    "Other"
+  ],
+  "keywords": [
+    "christmas",
+    "theme",
+    "snow",
+    "santa",
+    "holiday"
+  ],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "christmas.openScene",
+        "title": "Christmas: Open Christmas Scene"
+      }
+    ],
+    "themes": [
+      {
+        "label": "Christmas Night",
+        "uiTheme": "vs-dark",
+        "path": "./themes/christmas-theme.json"
+      }
+    ]
+  },
+  "scripts": {
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/vscode": "^1.90.0",
+    "typescript": "^5.6.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Isha-Lama/christmas-vsextension.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Isha-Lama/christmas-vsextension/issues"
+  },
+  "homepage": "https://github.com/Isha-Lama/christmas-vsextension#readme"
+}

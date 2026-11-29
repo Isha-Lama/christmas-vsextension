@@ -1,0 +1,117 @@
+/* ============================================================
+   Christmas Scene: night sky + falling snow
+   Colors match the "Christmas Night" theme.
+   ============================================================ */
+
+:root {
+  --navy-deep: #081124;
+  --navy: #0f1a30;
+  --navy-glow: #1b2d55;
+  --gold: #f5c451;
+  --snow: #eef4ff;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  overflow: hidden;
+}
+
+body {
+  /* Dark navy sky, a little lighter near the horizon (where the forest will go). */
+  background:
+    radial-gradient(ellipse at 50% 115%, var(--navy-glow) 0%, transparent 60%),
+    linear-gradient(180deg, var(--navy-deep) 0%, var(--navy) 55%, #15254a 100%);
+  background-color: var(--navy);
+}
+
+.scene {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+}
+
+/* Every layer covers the whole scene and ignores the mouse. */
+.layer {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+/* ---------- Stars ---------- */
+
+.star {
+  position: absolute;
+  border-radius: 50%;
+  background: #ffffff;
+  opacity: 0.5;
+  animation: twinkle var(--twinkle, 3s) ease-in-out infinite alternate;
+  animation-delay: var(--delay, 0s);
+}
+
+.star--gold {
+  background: var(--gold);
+  box-shadow: 0 0 4px var(--gold);
+}
+
+@keyframes twinkle {
+  from { opacity: 0.15; }
+  to   { opacity: 0.9; }
+}
+
+/* ---------- Snow ----------
+   Each flake has two parts:
+   .flake        moves DOWN  (the "fall" animation)
+   .flake__inner moves LEFT/RIGHT (the gentle "sway")
+   Splitting them lets both animations run at the same time. */
+
+.flake {
+  position: absolute;
+  top: -30px;
+  left: var(--x);
+  animation: fall var(--fall) linear infinite;
+  animation-delay: var(--delay);
+}
+
+.flake__inner {
+  display: block;
+  width: var(--size);
+  height: var(--size);
+  border-radius: 50%;
+  background: var(--snow);
+  opacity: var(--opacity);
+  animation: sway var(--sway) ease-in-out infinite alternate;
+}
+
+/* A few bigger "❄" crystal flakes, like in the design. */
+.flake--crystal .flake__inner {
+  width: auto;
+  height: auto;
+  background: none;
+  color: var(--snow);
+  font-size: var(--size);
+  line-height: 1;
+}
+
+@keyframes fall {
+  to { transform: translateY(calc(100vh + 60px)); }
+}
+
+@keyframes sway {
+  from { transform: translateX(calc(var(--drift) * -1)); }
+  to   { transform: translateX(var(--drift)); }
+}
+
+/* People who turn on "reduce motion" in their OS get a calm, still scene. */
+@media (prefers-reduced-motion: reduce) {
+  .star,
+  .flake,
+  .flake__inner {
+    animation: none;
+  }
+  .flake {
+    top: var(--rest-y);
+  }
+}
