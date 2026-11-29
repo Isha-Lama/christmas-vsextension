@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -4 140 88" role="img" aria-label="Santa waving from his sleigh">
+  <defs>
+    <linearGradient id="sleighRed" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e5484d"/>
+      <stop offset="1" stop-color="#b3252e"/>
+    </linearGradient>
+    <linearGradient id="coat" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e0434b"/>
+      <stop offset="1" stop-color="#c22f38"/>
+    </linearGradient>
+  </defs>
+
+  <!-- ===== Sack and presents in the back ===== -->
+  <path d="M30 46 C26 36 32 26 42 25 C52 24 56 34 54 46 Z" fill="#a0704a"/>
+  <path d="M37 27 C40 24 45 24 48 27" stroke="#6e4a30" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+  <path d="M40 34 C42 36 46 36 48 33" stroke="#8a5f3e" stroke-width="1.2" fill="none" opacity="0.7"/>
+  <!-- green present -->
+  <rect x="16" y="32" width="16" height="15" rx="1.8" fill="#2f8a5a"/>
+  <rect x="22.5" y="32" width="3" height="15" fill="#f5c451"/>
+  <rect x="16" y="38" width="16" height="3" fill="#f5c451"/>
+  <path d="M24 32 C20 27 17 29 19 31 C20 32 22 32 24 32 C26 32 28 32 29 31 C31 29 28 27 24 32 Z" fill="#f5c451"/>
+  <!-- red present -->
+  <rect x="27" y="22" width="13" height="12" rx="1.6" fill="#d63c43"/>
+  <rect x="32" y="22" width="3" height="12" fill="#ffffff"/>
+  <path d="M33.5 22 C30.5 18 28.5 19.5 30 21.2 C31 22 32.5 22 33.5 22 C34.5 22 36 22 37 21.2 C38.5 19.5 36.5 18 33.5 22 Z" fill="#ffffff"/>
+
+  <!-- ===== Santa's waving arm (behind his body) ===== -->
+  <path d="M63 39 C59 35 56 31 54 26" stroke="#c22f38" stroke-width="7.5" fill="none" stroke-linecap="round"/>
+  <ellipse cx="54.6" cy="27.4" rx="4.6" ry="3" transform="rotate(-60 54.6 27.4)" fill="#ffffff"/>
+  <circle cx="53" cy="22.6" r="3.9" fill="#2f8a5a"/>
+  <path d="M50.4 21 C49.4 19 51 18 52 19.6" stroke="#2f8a5a" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+
+  <!-- ===== Santa's body ===== -->
+  <path d="M58 52 C56 40 62 33 74 33 C86 33 92 40 90 52 Z" fill="url(#coat)"/>
+  <rect x="72" y="34" width="4.6" height="14" rx="2" fill="#ffffff"/>
+  <!-- belt with gold buckle -->
+  <rect x="59" y="41" width="30" height="4.4" fill="#2b2230"/>
+  <rect x="71.4" y="40.2" width="6" height="6" rx="1" fill="none" stroke="#f5c451" stroke-width="1.5"/>
+
+  <!-- arm holding the reins -->
+  <path d="M84 37 C88 40 92 42 96 43" stroke="#c22f38" stroke-width="7" fill="none" stroke-linecap="round"/>
+  <ellipse cx="94" cy="42.6" rx="2.8" ry="4" transform="rotate(20 94 42.6)" fill="#ffffff"/>
+  <circle cx="98.4" cy="44" r="3.8" fill="#2f8a5a"/>
+  <!-- reins leading off to the reindeer -->
+  <path d="M101 43.5 C114 43 126 41 140 39" stroke="#c9a07a" stroke-width="1.3" fill="none"/>
+
+  <!-- ===== Santa's head ===== -->
+  <circle cx="74" cy="22" r="10.5" fill="#f8d2b4"/>
+  <!-- ear -->
+  <circle cx="64" cy="22.5" r="2.4" fill="#f2c0a0"/>
+
+  <!-- big fluffy beard -->
+  <path d="M62.5 22 C60 30 61 38 66 43 C68 46 71.5 46.5 74 45 C76.5 46.5 80 46 82 43 C87 38 88 30 85.5 22 C82 28 78 29.5 74 29.5 C70 29.5 66 28 62.5 22 Z" fill="#ffffff"/>
+  <path d="M66 37 C68 40 70 41 72 40 M76 40 C78 41 80 40 82 37" stroke="#dfe6f2" stroke-width="1" fill="none" stroke-linecap="round"/>
+
+  <!-- rosy cheeks -->
+  <ellipse cx="67" cy="24.2" rx="2.9" ry="2" fill="#ff8fa3" opacity="0.8"/>
+  <ellipse cx="81.6" cy="24.2" rx="2.9" ry="2" fill="#ff8fa3" opacity="0.8"/>
+
+  <!-- curly mustache -->
+  <path d="M74 27 C71 25 67 25.5 66.5 28.5 C68 27.6 70 28.6 74 29.5 C78 28.6 80 27.6 81.5 28.5 C81 25.5 77 25 74 27 Z" fill="#ffffff" stroke="#dfe6f2" stroke-width="0.6"/>
+  <!-- button nose -->
+  <circle cx="74" cy="24.8" r="2.4" fill="#f09a86"/>
+  <circle cx="73.3" cy="24.1" r="0.7" fill="#ffffff" opacity="0.7"/>
+
+  <!-- happy closed eyes -->
+  <path d="M67.4 19.6 Q69.4 17.4 71.4 19.6" stroke="#2b2230" stroke-width="1.4" fill="none" stroke-linecap="round"/>
+  <path d="M76.6 19.6 Q78.6 17.4 80.6 19.6" stroke="#2b2230" stroke-width="1.4" fill="none" stroke-linecap="round"/>
+  <!-- bushy white eyebrows -->
+  <path d="M67 16.2 Q69.4 14.6 71.6 16" stroke="#ffffff" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+  <path d="M76.4 16 Q78.6 14.6 81 16.2" stroke="#ffffff" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+
+  <!-- ===== Hat ===== -->
+  <path d="M62.6 14 C62 5 70 0 79 2 C85 3.5 87.5 8 86 14 Z" fill="#d63c43"/>
+  <!-- floppy tip blowing backwards -->
+  <path d="M67 4.5 C60 -1 52 1 49 8.5 L53.5 10 C56 5.5 61 4.6 68.5 8.6 Z" fill="#c22f38"/>
+  <circle cx="50" cy="9.6" r="4.2" fill="#ffffff"/>
+  <!-- fur band -->
+  <rect x="60.6" y="11.6" width="27.4" height="6.4" rx="3.2" fill="#ffffff"/>
+
+  <!-- ===== Sleigh ===== -->
+  <path d="M12 40 C12 35 17 33 21 36 L33 44.5 L95 46 C101 46 105 42 107 36 C109 28 117 25.5 122 30 C126 35 123 43 119 48 C111 62 101 68 89 68 L35 68 C20 68 12 58 12 40 Z" fill="url(#sleighRed)"/>
+  <!-- gold rim -->
+  <path d="M21 36 L33 44.5 L95 46 C101 46 105 42 107 36 C109 28 117 25.5 122 30" stroke="#f5c451" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- curly scrolls at the back and front -->
+  <path d="M21 36 C17 32.5 12.5 35 13.5 38.6 C14.4 41 17.6 40.6 17.6 38.4" stroke="#f5c451" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+  <path d="M122 30 C125.5 33 124 37.6 120.6 37 C118.4 36.6 118.6 33.8 120.6 33.8" stroke="#f5c451" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+  <!-- gold swirl decoration -->
+  <path d="M38 57 C42 51 50 51 54 56 C58 61 66 61 70 56 C74 51 82 51 86 56 C89 60 95 60 98 56" stroke="#f5c451" stroke-width="1.6" fill="none" stroke-linecap="round" opacity="0.9"/>
+  <circle cx="54" cy="56" r="1.6" fill="#f5c451"/>
+  <circle cx="70" cy="56" r="1.6" fill="#f5c451"/>
+  <circle cx="86" cy="56" r="1.6" fill="#f5c451"/>
+  <path d="M24 63.5 L108 63.5" stroke="#9e1f28" stroke-width="1.2" opacity="0.5"/>
+
+  <!-- ===== Runners ===== -->
+  <path d="M36 68 L36 77 M88 68 L88 77" stroke="#f5c451" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="M19 77 C14 77 13 72.5 16.6 72.2" stroke="#f5c451" stroke-width="2.8" fill="none" stroke-linecap="round"/>
+  <path d="M19 77 L104 77 C118 77 126 70 126 62 C126 56 120.4 56 119.6 60" stroke="#f5c451" stroke-width="3" fill="none" stroke-linecap="round"/>
+</svg>

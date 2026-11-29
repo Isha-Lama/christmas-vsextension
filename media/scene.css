@@ -8,7 +8,18 @@
   --navy: #0f1a30;
   --navy-glow: #1b2d55;
   --gold: #f5c451;
+  --red: #e5484d;
+  --green: #5cc98a;
   --snow: #eef4ff;
+
+  /* Sizes for the flying sleigh (smaller on narrow panels, see bottom of file). */
+  --sleigh-w: 140px;
+  --deer-w: 80px;
+  --trail-w: 280px;
+  --holly-w: 165px;
+
+  /* Height of the snowy ground (forest, house, snowman, tree). */
+  --ground-h: clamp(120px, 40vh, 300px);
 }
 
 html,
@@ -104,14 +115,235 @@ body {
   to   { transform: translateX(var(--drift)); }
 }
 
+/* ---------- Santa's flight ----------
+   .flight      travels left -> right across the sky, then waits off-screen
+   .flight__bob gently bobs up and down while flying */
+
+.flight {
+  position: absolute;
+  top: 6%;
+  left: 0;
+  pointer-events: none;
+  animation: fly 28s linear infinite;
+  animation-delay: -4s; /* Santa is already on his way when the panel opens */
+}
+
+.flight__bob {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: max-content;
+  animation: bob 2.6s ease-in-out infinite alternate;
+}
+
+@keyframes fly {
+  0%   { transform: translate(-100%, 18px); }   /* fully hidden on the left */
+  35%  { transform: translate(35vw, -4px); }
+  70%  { transform: translate(100vw, 8px); }    /* fully gone on the right */
+  100% { transform: translate(100vw, 8px); }    /* short pause before the next trip */
+}
+
+@keyframes bob {
+  from { transform: translateY(-4px); }
+  to   { transform: translateY(4px); }
+}
+
+.sleigh {
+  position: relative;
+  z-index: 1;
+  width: var(--sleigh-w);
+  filter: drop-shadow(0 0 6px rgba(245, 196, 81, 0.25));
+}
+
+.reindeer {
+  position: relative;
+  z-index: 1;
+  width: var(--deer-w);
+  margin-left: 2px;
+  animation: gallop 0.9s ease-in-out infinite alternate;
+}
+
+.reindeer--back  { top: -2px; animation-delay: -0.45s; }
+.reindeer--front { top: -10px; }
+
+@keyframes gallop {
+  from { transform: rotate(-5deg) translateY(1px); }
+  to   { transform: rotate(4deg) translateY(-2px); }
+}
+
+/* Thin reins from Santa's mitten to the reindeer. */
+.reins {
+  position: absolute;
+  z-index: 0;
+  top: 44%;
+  left: calc(var(--trail-w) - 16px + var(--sleigh-w) * 0.7);
+  width: calc(var(--deer-w) * 1.75);
+  height: 8px;
+  border-bottom: 1.5px solid rgba(201, 160, 122, 0.85);
+  border-radius: 0 0 50% 50%;
+}
+
+/* ---------- Sparkle trail + Christmas lights ---------- */
+
+.trail {
+  position: relative;
+  width: var(--trail-w);
+  height: 48px;
+  margin-right: -16px; /* tuck the trail right up to the back of the sleigh */
+  top: 14px;
+  /* Fade the trail out towards the left. */
+  -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 75%);
+  mask-image: linear-gradient(to right, transparent 0%, #000 75%);
+}
+
+/* The glowing golden streak. */
+.trail::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 50%;
+  height: 2px;
+  border-radius: 2px;
+  background: linear-gradient(to right, rgba(245, 196, 81, 0), rgba(255, 228, 150, 0.95));
+  box-shadow: 0 0 8px 1px rgba(245, 196, 81, 0.6);
+}
+
+.sparkle {
+  position: absolute;
+  width: var(--size);
+  height: var(--size);
+  border-radius: 50%;
+  background: #fff3c4;
+  box-shadow: 0 0 6px 1px rgba(245, 196, 81, 0.9);
+  animation: sparkle var(--twinkle) ease-in-out infinite alternate;
+  animation-delay: var(--delay);
+}
+
+/* A few sparkles are little 4-point stars. */
+.sparkle--star {
+  width: auto;
+  height: auto;
+  background: none;
+  box-shadow: none;
+  color: #ffe596;
+  font-size: var(--size);
+  line-height: 1;
+  text-shadow: 0 0 6px rgba(245, 196, 81, 0.9);
+}
+
+@keyframes sparkle {
+  from { opacity: 0.1; transform: scale(0.6); }
+  to   { opacity: 1;   transform: scale(1.1); }
+}
+
+/* ---------- Snowy ground ----------
+   Everything here is still. The only movement is the tree lights,
+   which glow by themselves inside forest.svg and christmas-tree.svg. */
+
+.ground {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: var(--ground-h);
+  pointer-events: none;
+}
+
+.forest {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+/* The decorated tree: on the right, a bit smaller so it doesn't distract. */
+.tree {
+  position: absolute;
+  right: 1.5%;
+  bottom: calc(var(--ground-h) * 0.02);
+  height: calc(var(--ground-h) * 0.92);
+  filter: drop-shadow(0 0 10px rgba(245, 196, 81, 0.18));
+}
+
+/* The snowman stands just left of the tree... */
+.snowman {
+  position: absolute;
+  right: calc(1.5% + var(--ground-h) * 0.6);
+  bottom: calc(var(--ground-h) * 0.04);
+  height: calc(var(--ground-h) * 0.42);
+}
+
+/* ...and the gingerbread house just left of the snowman. */
+.house {
+  position: absolute;
+  right: calc(1.5% + var(--ground-h) * 0.92);
+  bottom: calc(var(--ground-h) * 0.05);
+  height: calc(var(--ground-h) * 0.55);
+}
+
+/* ---------- Holly (top-right corner) ---------- */
+
+.holly {
+  position: absolute;
+  top: -4px;
+  right: -2px;
+  width: var(--holly-w);
+  pointer-events: none;
+  transform-origin: top right;
+  filter: drop-shadow(0 3px 6px rgba(0, 0, 0, 0.45));
+  animation: holly-sway 7s ease-in-out infinite alternate;
+}
+
+@keyframes holly-sway {
+  from { transform: rotate(-2deg); }
+  to   { transform: rotate(1.5deg); }
+}
+
+/* ---------- Smaller panels ---------- */
+
+@media (max-width: 700px) {
+  :root {
+    --sleigh-w: 100px;
+    --deer-w: 58px;
+    --trail-w: 170px;
+    --holly-w: 115px;
+  }
+}
+
+/* The short strip in the bottom panel: smaller Santa, taller ground, no holly. */
+@media (max-height: 340px) {
+  :root {
+    --sleigh-w: 74px;
+    --deer-w: 42px;
+    --trail-w: 140px;
+    --ground-h: 62vh;
+  }
+  .flight {
+    top: 4%;
+  }
+  .holly {
+    display: none;
+  }
+}
+
 /* People who turn on "reduce motion" in their OS get a calm, still scene. */
 @media (prefers-reduced-motion: reduce) {
   .star,
   .flake,
-  .flake__inner {
+  .flake__inner,
+  .flight__bob,
+  .reindeer,
+  .sparkle,
+  .holly {
     animation: none;
   }
   .flake {
     top: var(--rest-y);
+  }
+  /* Santa waits, parked in the middle of the sky. */
+  .flight {
+    animation: none;
+    transform: translateX(calc(50vw - 50%));
   }
 }

@@ -20,13 +20,48 @@
     "holiday"
   ],
   "main": "./out/extension.js",
+  "activationEvents": [
+    "onStartupFinished"
+  ],
   "contributes": {
     "commands": [
       {
         "command": "christmas.openScene",
         "title": "Christmas: Open Christmas Scene"
+      },
+      {
+        "command": "christmas.showPanelScene",
+        "title": "Christmas: Show Scene in Bottom Panel"
       }
     ],
+    "viewsContainers": {
+      "panel": [
+        {
+          "id": "christmasScenePanel",
+          "title": "Christmas",
+          "icon": "media/tree-icon.svg"
+        }
+      ]
+    },
+    "views": {
+      "christmasScenePanel": [
+        {
+          "type": "webview",
+          "id": "christmas.sceneView",
+          "name": "Christmas Scene"
+        }
+      ]
+    },
+    "configuration": {
+      "title": "Christmas",
+      "properties": {
+        "christmas.showSceneOnStartup": {
+          "type": "boolean",
+          "default": true,
+          "description": "Show the Christmas Scene in the bottom panel automatically when VS Code starts."
+        }
+      }
+    },
     "themes": [
       {
         "label": "Christmas Night",

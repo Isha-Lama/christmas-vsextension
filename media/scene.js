@@ -53,4 +53,29 @@
 
     snow.appendChild(flake);
   }
+
+  // ---------- Santa's golden glitter trail ----------
+  const trail = document.getElementById('trail');
+  if (trail) {
+    // All gold: tiny glowing glitter dots plus little twinkling stars.
+    const SPARKLE_COUNT = 46;
+    for (let i = 0; i < SPARKLE_COUNT; i++) {
+      const isStar = Math.random() < 0.4;
+      const sparkle = document.createElement('span');
+      sparkle.className = isStar ? 'sparkle sparkle--star' : 'sparkle';
+      if (isStar) {
+        sparkle.textContent = Math.random() < 0.6 ? '✦' : '✧';
+      }
+
+      // More glitter near Santa (right side), thinning out far behind.
+      const x = 100 - Math.pow(Math.random(), 1.6) * 100;
+      sparkle.style.left = x + '%';
+      sparkle.style.top = rand(10, 90) + '%';
+      sparkle.style.setProperty('--size', (isStar ? rand(6, 12) : rand(1.5, 3.5)) + 'px');
+      sparkle.style.setProperty('--twinkle', rand(0.35, 1) + 's');
+      sparkle.style.setProperty('--delay', -rand(0, 1) + 's');
+
+      trail.appendChild(sparkle);
+    }
+  }
 })();

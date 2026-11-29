@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 130" role="img" aria-label="Cute snowman">
+  <defs>
+    <radialGradient id="snowBall" cx="0.38" cy="0.35" r="0.75">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.7" stop-color="#eef4ff"/>
+      <stop offset="1" stop-color="#cfdcf0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- shadow on the snow -->
+  <ellipse cx="50" cy="125" rx="30" ry="4" fill="#cfdcf0"/>
+
+  <!-- stick arms (one waving) -->
+  <g stroke="#6b4630" stroke-width="2.4" fill="none" stroke-linecap="round">
+    <path d="M33 64 L12 52"/>
+    <path d="M18 55.5 L14 47"/>
+    <path d="M67 62 L88 44"/>
+    <path d="M82 49 L90 50"/>
+    <path d="M84 47 L83 39"/>
+  </g>
+
+  <!-- three snowballs -->
+  <circle cx="50" cy="100" r="26" fill="url(#snowBall)"/>
+  <circle cx="50" cy="66" r="19" fill="url(#snowBall)"/>
+  <circle cx="50" cy="38" r="15" fill="url(#snowBall)"/>
+
+  <!-- coal buttons -->
+  <circle cx="50" cy="62" r="2.1" fill="#2b2230"/>
+  <circle cx="50" cy="72" r="2.1" fill="#2b2230"/>
+  <circle cx="50" cy="94" r="2.3" fill="#2b2230"/>
+  <circle cx="50" cy="105" r="2.3" fill="#2b2230"/>
+
+  <!-- cozy red scarf with green stripes -->
+  <path d="M35 49 Q50 56 65 49 L66 55.5 Q50 62.5 34 55.5 Z" fill="#e5484d"/>
+  <path d="M57 54 L61 75 L53.5 76 L51.5 56 Z" fill="#d63c43"/>
+  <path d="M53 63 L60 62 M53.6 69 L60.6 68" stroke="#2f8a5a" stroke-width="2"/>
+  <path d="M42 51.5 L42 57.5 M48 53 L48 59" stroke="#2f8a5a" stroke-width="2"/>
+
+  <!-- face -->
+  <circle cx="44.5" cy="35" r="2" fill="#2b2230"/>
+  <circle cx="55.5" cy="35" r="2" fill="#2b2230"/>
+  <circle cx="45.1" cy="34.3" r="0.6" fill="#ffffff"/>
+  <circle cx="56.1" cy="34.3" r="0.6" fill="#ffffff"/>
+  <ellipse cx="41" cy="41" rx="2.6" ry="1.6" fill="#ff8fa3" opacity="0.75"/>
+  <ellipse cx="59" cy="41" rx="2.6" ry="1.6" fill="#ff8fa3" opacity="0.75"/>
+  <path d="M50 38.5 L63 41 L50 42.5 Z" fill="#ff8c3a"/>
+  <circle cx="45" cy="45" r="0.9" fill="#2b2230"/>
+  <circle cx="48" cy="46.4" r="0.9" fill="#2b2230"/>
+  <circle cx="51.4" cy="46.6" r="0.9" fill="#2b2230"/>
+  <circle cx="54.6" cy="45.4" r="0.9" fill="#2b2230"/>
+
+  <!-- top hat with a red band and holly -->
+  <rect x="33" y="23" width="34" height="4" rx="2" fill="#1d2233"/>
+  <rect x="38" y="5" width="24" height="19" rx="2" fill="#1d2233"/>
+  <rect x="38" y="17" width="24" height="4" fill="#e5484d"/>
+  <path d="M58 17 Q63 13 66 16 Q62 18 58 17 Z" fill="#2f8a5a"/>
+  <circle cx="58" cy="17.5" r="1.8" fill="#d42f3a"/>
+  <rect x="38" y="5" width="24" height="2" rx="1" fill="#ffffff" opacity="0.85"/>
+</svg>

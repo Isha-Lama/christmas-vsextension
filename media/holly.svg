@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 110" role="img" aria-label="Holly leaves with red berries">
+  <defs>
+    <!-- One spiky holly leaf, pointing right from (0,0). We reuse it three times. -->
+    <path id="leaf" d="M0 0 Q6 -8 10 -12 Q14 -6 20 -11 Q24 -4 30 -12 Q34 -5 40 -11 Q44 -4 50 -10 Q54 -4 62 0 Q54 4 50 10 Q44 4 40 11 Q34 5 30 12 Q24 4 20 11 Q14 6 10 12 Q6 8 0 0 Z"/>
+    <linearGradient id="leafShade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#1b6e3f"/>
+      <stop offset="1" stop-color="#2f9a5a"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Leaves spreading out from the top-right corner -->
+  <g transform="translate(116 26) rotate(118)">
+    <use href="#leaf" fill="#17663a"/>
+    <path d="M3 0 L58 0" stroke="#4fbf7a" stroke-width="1.2" opacity="0.6"/>
+  </g>
+  <g transform="translate(116 26) rotate(198)">
+    <use href="#leaf" fill="url(#leafShade)"/>
+    <path d="M3 0 L58 0" stroke="#6fd39a" stroke-width="1.2" opacity="0.6"/>
+  </g>
+  <g transform="translate(116 26) rotate(158)">
+    <use href="#leaf" fill="#238a4c"/>
+    <path d="M3 0 L58 0" stroke="#6fd39a" stroke-width="1.2" opacity="0.6"/>
+  </g>
+
+  <!-- Red berries with a little shine -->
+  <circle cx="110" cy="31" r="7" fill="#d42f3a"/>
+  <circle cx="121" cy="37" r="6.5" fill="#c4232f"/>
+  <circle cx="108" cy="43" r="6.2" fill="#e03a45"/>
+  <circle cx="107.5" cy="28.5" r="2" fill="#ffffff" opacity="0.7"/>
+  <circle cx="119" cy="34.5" r="1.8" fill="#ffffff" opacity="0.6"/>
+  <circle cx="106" cy="40.5" r="1.7" fill="#ffffff" opacity="0.6"/>
+</svg>
