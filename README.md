@@ -26,7 +26,7 @@ Transform your Visual Studio Code editor into a cozy Christmas environment with 
 3. Select **Christmas Night**.
 
 ## 🎄 Preview
-<img width="500" height="300" alt="Screenshot 2026-12-06 125444" src="https://github.com/user-attachments/assets/7ef33b3f-2502-405b-a5e4-6ac9354948fb" />
+ <img src="images/christmas.png" width="600" alt="Christmas Coding Cozy preview" />
 
 
 
