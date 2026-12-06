@@ -1,3 +1,4 @@
+<img width="1643" height="967" alt="Screenshot 2026-12-06 125444" src="https://github.com/user-attachments/assets/494b9591-3bf9-4fa1-a0d2-a8fc0cd6c4f6" />
 # 🎄 Christmas Coding Cozy
 
 **Bring the magic of Christmas into your coding workspace!**
@@ -26,6 +27,8 @@ Transform your Visual Studio Code editor into a cozy Christmas environment with 
 3. Select **Christmas Night**.
 
 ## 🎄 Preview
+<img width="1643" height="967" alt="Screenshot 2026-12-06 125444" src="https://github.com/user-attachments/assets/7ef33b3f-2502-405b-a5e4-6ac9354948fb" />
+
 
 
 ## 🎅 Available Commands
