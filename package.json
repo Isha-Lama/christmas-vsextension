@@ -1,7 +1,7 @@
 {
   "name": "christmas-vsextension",
   "displayName": "Christmas Coding Cozy",
-  "icon": "images/icon.webp",
+  "icon": "images/icon.png",
   "description": "A cozy animated Christmas experience for VS Code: snowy navy theme, Santa's sleigh, and a festive animated scene.",
   "version": "0.0.4",
   "publisher": "isha-ghising",
@@ -40,7 +40,7 @@
         {
           "id": "christmasScenePanel",
           "title": "Christmas",
-          "icon": "images/icon.webp"
+          "icon": "images/icon.png"
         }
       ]
     },
